@@ -1,0 +1,144 @@
+/* common css start*/
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+
+}
+input{
+    outline:none;
+    
+}
+:root{
+    --barnfonts:"PT Sans", sans-serif;
+}
+p{ 
+    margin-top:25px;
+    font-size:20px;
+    font-family:var(--barnfonts);
+}
+/* common css end*/
+.To_do_app{
+    width:500px;
+    border:2px solid  #7a1cac;
+    border-radius:10px;
+    padding:9px;
+}
+.To_do_app .heading{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.To_do_app .heading .head{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#7a1cac;
+}
+.To_do_app .heading  .head .pen{
+    font-size:32px;
+}
+
+.To_do_app .heading .head h1{
+      font-family:var(--barnfonts);
+}
+.To_do_app .heading .done{
+    display:flex;
+    gap:3px;
+}
+.To_do_app .heading .done h2{
+     font-size:32px;
+     font-family:var(--barnfonts);
+     color:#7a1cac;
+
+}
+.To_do_app .heading .done  .comp{
+     font-size:32px;
+     font-family:var(--barnfonts);
+    color:#93DA97;
+}
+.To_do_app  .inputbox {
+    margin-top:30px;
+    position: relative;
+    width:100%;
+}
+.To_do_app  .inputbox input{
+    width:100%;
+    height:41px;
+    border-radius:10px;
+    padding:8px 20px;
+    border:1px solid #DED3C4;
+    
+}
+.To_do_app  .inputbox input::placeholder{
+    padding: 10px;
+}
+.To_do_app  .inputbox  button{
+    padding:12px 16px;
+    border-radius:10px;
+    border:none;
+    background-color:#7a1cac;
+    color:#ffffff;
+    font-family:var(--barnfonts);
+    position: absolute;
+    right:1px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.alltodo{
+    max-height:400px;
+    overflow-y:scroll;
+    margin-top:10px;
+}
+
+
+/* single to do */
+.taskadd{
+    width:100%;
+    display: flex;
+    border-radius:7px;
+    height:40px;
+    margin-top:20px;
+    position: relative;
+}
+.taskadd input {
+    width:100%;
+    padding:7px; 
+    border:1px solid #DED3C4;
+    border-radius: 7px;
+}
+.taskadd input::placeholder{
+  padding: 10px;
+}
+.taskadd .allbtn{
+    right:1px;
+    position: absolute;
+}
+.taskadd button{
+  padding: 13px;
+  border:none;
+  border-radius:7px ;
+  
+}
+.taskadd  .edit{
+    background-color:#FFD63A;
+    color: #FFFCFB;
+}
+
+.taskadd  .check{
+    background-color: #06923E;
+    color: #FFFCFB;
+}
+.taskadd .del{
+    background-color: #DC3C22;
+    color: #FFFCFB;
+}
